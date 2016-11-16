@@ -24,7 +24,7 @@ The web application home page is divided into four parts
 
 The **search** enables you to search for jobs that are either active or non-active based on their location, job title, pay, hours, month, range between two months
 
-The entry page**** enables you to add jobs to the database more specifically the job attributes such as job title, job location, job description, hours worked, hourly rate, etc.
+The **entry page** enables you to add jobs to the database more specifically the job attributes such as job title, job location, job description, hours worked, hourly rate, etc.
 
 The **history** shows you all jobs that you have worked.
 

@@ -10,19 +10,19 @@
 
 The primary reason I created this web application was to keep track of the different locations for the places that I have worked as well as the different rate of pay associated with each place. 
 
-It is true that Excel is a great application for storing data especially in the format that I require. The problem that led me to create this was because due to the many places over certain amount of time has resulted in a spreadsheet that is hundred of hundreds rows long. This has made it exceptional difficult to query jobs based on location, job title, hours, pay, etc.
+It is true that Excel is a great application for storing data especially in the format that I require. The problem that led me to create this application was because over certain period amount of time I have worked in a lot of different places which has resulted in a spreadsheet that is hundred of hundreds rows long. This has made it exceptional difficult to query jobs based on location, job title, hours, pay, etc.
 
 ## What is job diary?
 
-Job diary is a web application that can be run on your personal computer to keep track of the different jobs that you have worked or are working. It can be used for people who work shifts, non-shifts, 9-5, etc. 
+Job diary is a web application that can be run on your personal computer or laptop to keep track of the different jobs that you have worked, currently working or not yet worked. It can be used by people who work shifts, non-shifts, 9-5, etc. 
 
-Once logged the web application home page is divided into four parts 
+Once logged in the web application's home page is divided into four parts .
 * Search page
 * Entry page
 * History page
 * Active page. 
 
-The **search page** enables the user to search for jobs that are either active or non-active based on their location, job title, pay, hours, month, range between two months, etc.
+The **search page** enables the user to search for jobs that are either active or non-active based on their location, job title, pay, hours, months, range between two months, etc.
 
 The **entry page** enables you to add jobs to the database more specifically the job attributes such as the job title, the job location, the job description, the hours worked, the hourly rate, etc.
 

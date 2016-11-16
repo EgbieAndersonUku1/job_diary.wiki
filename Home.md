@@ -14,6 +14,20 @@ It is true that Excel is a great application for storing data especially in the 
 
 ## What is job diary?
 
-Job diary is a web application that can be run on your personal computer to keep track of the different jobs that you have worked or are working. It can be used for people who work shifts, non-shifts, 9-5, etc. The web application home page is divided into four parts search, entry page, history, active page. 
+Job diary is a web application that can be run on your personal computer to keep track of the different jobs that you have worked or are working. It can be used for people who work shifts, non-shifts, 9-5, etc. 
+
+The web application home page is divided into four parts 
+* Search
+* Entry page
+* History
+* Active page. 
+
+The **search** enables you to search for jobs that are either active or non-active based on their location, job title, pay, hours, month, range between two months
+
+The entry page**** enables you to add jobs to the database more specifically the job attributes such as job title, job location, job description, hours worked, hourly rate, etc.
+
+The **history** shows you all jobs that you have worked.
+
+The **Active page** shows you all jobs that you have yet to work.
 
 

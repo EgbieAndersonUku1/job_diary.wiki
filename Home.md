@@ -10,7 +10,7 @@
 
 The primary reason I created this web application was to keep track of the different locations for the places that I have worked as well as the different rate of pay associated with each place. 
 
-It is true that Excel is a great application for storing data especially in the format that I require. The problem that led me to create this application was because over certain period amount of time I have worked in a lot of different places which has resulted in a spreadsheet that is hundred of hundreds rows long. This has made it exceptional difficult to query jobs based on location, job title, hours, pay, etc.
+Yes it is true that Excel is a great application and can be used for storing data especially in the format that I require. But the problem that led me to create this application was because over a certain period amount of time I have worked in a lot of different places which has resulted in a spreadsheet that is hundred of hundreds rows long. This has made it exceptional difficult to query jobs based on their location, job title, hours, pay, etc.
 
 ## What is job diary?
 
@@ -30,4 +30,6 @@ The **history page** shows you all jobs that you have worked in the past.
 
 The **Active page** shows you all future jobs that you have yet to work.
 
+## I know this is a stupid question but how do I use the search form?
 
+The search form contains twelve fields. The first ten fields enables the user to search the database based the attribute of the jobs e.g. job title, location, etc. The bottom field enables the user to search for job based on the range of two dates. This can either been in months or dates but not a combination of both. For example you can not use month in the first field and date in the second field or vice versa because the application will return as data not found. The value for both fields must be the same. If months are used for both fields the application will return all the days worked between those two months including the starting and ending months. If dates are used instead which must be in the form of YYYY-MM-DD the application returns all the days worked between those two dates including the starting and ending date.
